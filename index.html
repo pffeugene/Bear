@@ -10,7 +10,8 @@
 <body>
   <h1>Moss Notes 🐻</h1>
   <p id="thought"></p>
-  <textarea id="note" placeholder="Запиши свою мысль..."></textarea>
+  <textarea id="note" aria-label="Заметка" placeholder="Запиши свою мысль..."></textarea>
+  <div id="status" class="status-indicator" aria-live="polite"></div>
   <script src="script.js"></script>
   <script>
     if ('serviceWorker' in navigator) {

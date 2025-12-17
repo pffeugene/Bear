@@ -17,3 +17,16 @@ textarea {
   font-size: 15px;
   box-sizing: border-box;
 }
+
+textarea:focus {
+  outline: 2px solid #91cfff;
+  outline-offset: -2px;
+}
+
+.status-indicator {
+  margin-top: 8px;
+  font-size: 0.9em;
+  color: #888;
+  height: 1.2em; /* Prevent layout shift */
+  transition: opacity 0.3s ease;
+}
