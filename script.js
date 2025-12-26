@@ -4,5 +4,6 @@ window.onload = () => {
   if (saved) el.value = saved;
   el.addEventListener('input', () => {
     localStorage.setItem('mossNote', el.value);
+    document.getElementById('thought').textContent = 'Сохранено';
   });
 };
