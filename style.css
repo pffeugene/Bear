@@ -17,3 +17,15 @@ textarea {
   font-size: 15px;
   box-sizing: border-box;
 }
+
+textarea:focus {
+  outline: 2px solid #91cfff;
+  outline-offset: -2px;
+}
+
+#thought {
+  font-size: 0.8rem;
+  color: #aaa;
+  min-height: 1.2em;
+  margin: 5px 0;
+}
