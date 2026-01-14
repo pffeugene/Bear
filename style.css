@@ -17,3 +17,18 @@ textarea {
   font-size: 15px;
   box-sizing: border-box;
 }
+textarea:focus {
+  outline: 2px solid #91cfff;
+  outline-offset: -2px;
+}
+#thought {
+  min-height: 1.2em;
+  font-size: 0.9em;
+  color: #aaa;
+  margin: 5px 0;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+#thought.visible {
+  opacity: 1;
+}
