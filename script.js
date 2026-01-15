@@ -1,3 +1,9 @@
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('serviceWorker.js')
+    .then(() => console.log('✅ Service Worker зарегистрирован'))
+    .catch(err => console.error('SW ошибка:', err));
+}
+
 window.onload = () => {
   const el = document.getElementById('note');
   const saved = localStorage.getItem('mossNote');
