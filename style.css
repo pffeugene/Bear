@@ -17,3 +17,18 @@ textarea {
   font-size: 15px;
   box-sizing: border-box;
 }
+
+#thought {
+  min-height: 1.2em;
+  color: #888;
+  font-size: 0.9em;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0s linear 0.3s;
+  margin: 5px 0;
+}
+#thought.visible {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.3s ease, visibility 0s linear 0s;
+}
