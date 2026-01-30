@@ -17,3 +17,21 @@ textarea {
   font-size: 15px;
   box-sizing: border-box;
 }
+
+/* UX & Accessibility Enhancements */
+#thought {
+  min-height: 1.2em;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  color: #888;
+  margin: 5px 0;
+}
+
+#thought.visible {
+  opacity: 1;
+}
+
+textarea:focus {
+  outline: 2px solid #91cfff;
+  outline-offset: -2px;
+}
