@@ -1,6 +1,6 @@
 self.addEventListener("install", e => {
   e.waitUntil(
-    caches.open("moss-cache").then(cache => {
+    caches.open("moss-cache-v2").then(cache => {
       return cache.addAll([
         "index.html",
         "style.css",
