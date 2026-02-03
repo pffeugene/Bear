@@ -6,3 +6,9 @@ window.onload = () => {
     localStorage.setItem('mossNote', el.value);
   });
 };
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('serviceWorker.js')
+    .then(() => console.log('✅ Service Worker зарегистрирован'))
+    .catch(err => console.error('SW ошибка:', err));
+}
