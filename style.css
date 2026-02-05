@@ -6,6 +6,16 @@ body {
   margin: 0;
   font-size: 16px;
 }
+#thought {
+  min-height: 1.5em;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  color: #888;
+  margin: 0;
+}
+#thought.visible {
+  opacity: 1;
+}
 textarea {
   width: 100%;
   height: 120px;
