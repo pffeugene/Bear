@@ -17,3 +17,11 @@ textarea {
   font-size: 15px;
   box-sizing: border-box;
 }
+#thought {
+  min-height: 1.5em;
+  color: #91cfff;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
